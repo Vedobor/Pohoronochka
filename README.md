@@ -71,4 +71,3 @@ node --test tests/core.test.cjs tests/zpg.test.cjs tests/journal-separation.test
 ---
 
 **English:** Pohoronochka is an independent anti-war satirical art project for Android, using service-app conventions to examine the commodification of human life. The interface is in Russian. Payments, prizes, deliveries and generated characters are fictional. Contains dark humour and references to war, death and sexual violence. [Download the Android APK](https://github.com/Vedobor/Pohoronochka/releases/download/v1.0-alpha/Pohoronochka-1.0-alpha.apk).
-

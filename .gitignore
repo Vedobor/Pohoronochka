@@ -1,0 +1,14 @@
+.tools/
+.signing/
+.codex-attachments/
+build/
+artifacts/
+node_modules/
+android/.gradle/
+android/local.properties
+android/**/build/
+*.jks
+*.keystore
+*.idsig
+.env
+.env.*

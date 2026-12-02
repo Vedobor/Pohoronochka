@@ -1,0 +1,1243 @@
+[
+  {
+    "version": 1,
+    "onboarded": false,
+    "fighters": [
+      {
+        "id": "mwz7kl1x-vyi5os4",
+        "name": "Архив 1.11",
+        "type": "contract",
+        "personalNumber": "",
+        "contractRegion": "",
+        "photo": "",
+        "role": "infantry",
+        "status": 300,
+        "severe": false,
+        "created": 1800000000000,
+        "deadline": 1800124594847,
+        "history": [
+          {
+            "status": 100,
+            "at": 1800000000000,
+            "text": "Досье оформлено",
+            "kind": "dossier"
+          },
+          {
+            "id": "mwz7kl1x-vyi5os4-v2-story-0",
+            "status": 100,
+            "text": "Прибыл на ноль",
+            "at": 1800000000000,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl1x-vyi5os4-v2-story-1",
+            "status": 100,
+            "text": "На позиции",
+            "at": 1800000120000,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl1x-vyi5os4-v2-story-2",
+            "status": 100,
+            "text": "Служба продолжается",
+            "at": 1800000240000,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl1x-vyi5os4-v2-story-3",
+            "status": 100,
+            "text": "Служба продолжается",
+            "at": 1800014808548,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl1x-vyi5os4-v2-story-4",
+            "status": 100,
+            "text": "Отправлен в штурма",
+            "at": 1800043276018,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl1x-vyi5os4-v2-story-5",
+            "status": 100,
+            "text": "Петушнули",
+            "at": 1800065184830,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl1x-vyi5os4-v2-story-6",
+            "status": 300,
+            "text": "Ранен",
+            "at": 1800083039753,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl1x-vyi5os4-v2-story-7",
+            "status": 300,
+            "text": "В госпитале",
+            "at": 1800107949191,
+            "kind": "service"
+          }
+        ],
+        "outside": false,
+        "eligible": false,
+        "zpg": {
+          "version": 2,
+          "seed": 7,
+          "startedAt": 1800000000000,
+          "lastAt": 1800107949191,
+          "speed": 30,
+          "cursor": 8,
+          "plan": [
+            {
+              "id": "story-0",
+              "node": "arrival",
+              "base": "position",
+              "at": 1800000000000,
+              "text": "Прибыл на ноль",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-1",
+              "node": "positionIntro",
+              "base": "position",
+              "at": 1800000120000,
+              "text": "На позиции",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-2",
+              "node": "continue",
+              "base": "position",
+              "at": 1800000240000,
+              "text": "Служба продолжается",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-3",
+              "node": "continue",
+              "base": "position",
+              "at": 1800014808548,
+              "text": "Служба продолжается",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-4",
+              "node": "assault",
+              "base": "assault",
+              "at": 1800043276018,
+              "text": "Отправлен в штурма",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Штурмы"
+            },
+            {
+              "id": "story-5",
+              "node": "hit",
+              "base": "assault",
+              "at": 1800065184830,
+              "text": "Петушнули",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Штурмы"
+            },
+            {
+              "id": "story-6",
+              "node": "wounded",
+              "base": "assault",
+              "at": 1800083039753,
+              "text": "Ранен",
+              "status": 300,
+              "terminal": null,
+              "special": false,
+              "sector": "Медпункт"
+            },
+            {
+              "id": "story-7",
+              "node": "hospital",
+              "base": "assault",
+              "at": 1800107949191,
+              "text": "В госпитале",
+              "status": 300,
+              "terminal": null,
+              "special": false,
+              "sector": "Медпункт"
+            },
+            {
+              "id": "story-8",
+              "node": "recovered",
+              "base": "position",
+              "at": 1800124594847,
+              "text": "Вернулся в строй",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-9",
+              "node": "continue",
+              "base": "position",
+              "at": 1800146459844,
+              "text": "Служба продолжается",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-10",
+              "node": "continue",
+              "base": "position",
+              "at": 1800166158448,
+              "text": "Служба продолжается",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-11",
+              "node": "continue",
+              "base": "position",
+              "at": 1800188258697,
+              "text": "Служба продолжается",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-12",
+              "node": "continue",
+              "base": "position",
+              "at": 1800216741121,
+              "text": "Служба продолжается",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-13",
+              "node": "continue",
+              "base": "position",
+              "at": 1800243781147,
+              "text": "Служба продолжается",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-14",
+              "node": "continue",
+              "base": "position",
+              "at": 1800260249813,
+              "text": "Служба продолжается",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-15",
+              "node": "hit",
+              "base": "position",
+              "at": 1800278839510,
+              "text": "Петушнули",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-16",
+              "node": "wounded",
+              "base": "position",
+              "at": 1800294312570,
+              "text": "Ранен",
+              "status": 300,
+              "terminal": null,
+              "special": false,
+              "sector": "Медпункт"
+            },
+            {
+              "id": "story-17",
+              "node": "returned",
+              "base": "position",
+              "at": 1800316686005,
+              "text": "Вернули в строй",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-18",
+              "node": "drugs",
+              "base": "position",
+              "at": 1800340879314,
+              "text": "Ваш боец обдолбался",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-19",
+              "node": "basement",
+              "base": "position",
+              "at": 1800364270395,
+              "text": "Отправлен на подвал и избит",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-20",
+              "node": "inBasement",
+              "base": "position",
+              "at": 1800379246085,
+              "text": "На подвале",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-21",
+              "node": "zeroed",
+              "base": "position",
+              "at": 1800396165243,
+              "text": "Обнулен",
+              "status": 200,
+              "terminal": "death",
+              "special": false,
+              "sector": "Служба завершена"
+            }
+          ],
+          "current": "hospital",
+          "pending": "story-8",
+          "endedAt": null,
+          "outcome": null,
+          "deathPresented": false,
+          "specialPresented": [],
+          "sector": "Медпункт",
+          "legacy": false,
+          "deathAt": 1800396165243,
+          "plannedOutcome": "death",
+          "paper": {
+            "kind": "paper",
+            "number": "PH-MWZ7KL1X-VYI5OS4",
+            "at": 1800396165243,
+            "eta": 1800988552546,
+            "stage": 0,
+            "steps": [
+              {
+                "at": 1800396165243,
+                "label": "Принята почтой",
+                "city": "Пункт отправления"
+              },
+              {
+                "at": 1800467251719,
+                "label": "Покинула сортировочный центр",
+                "city": "Тула"
+              },
+              {
+                "at": 1800579805307,
+                "label": "Прибыла на сортировку",
+                "city": "Казань"
+              },
+              {
+                "at": 1800692358894,
+                "label": "Передана в следующий узел",
+                "city": "Пенза"
+              },
+              {
+                "at": 1800822684101,
+                "label": "Прибыла в отделение",
+                "city": "Ярославль"
+              },
+              {
+                "at": 1800923389943,
+                "label": "Передана почтальону",
+                "city": "Отделение получателя"
+              },
+              {
+                "at": 1800988552546,
+                "label": "Получена",
+                "city": "Адрес получателя"
+              }
+            ]
+          },
+          "cargo": {
+            "kind": "cargo",
+            "number": "G200-MWZ7KL1X-VYI5OS4",
+            "at": 1800396165243,
+            "eta": 1801029181541,
+            "stage": 0,
+            "steps": [
+              {
+                "at": 1800396165243,
+                "label": "Принят к перевозке",
+                "city": "Пункт отправления"
+              },
+              {
+                "at": 1800472127199,
+                "label": "Передан в транспортный узел",
+                "city": "Воронеж"
+              },
+              {
+                "at": 1800592400295,
+                "label": "Прибыл на перевалочный пункт",
+                "city": "Курск"
+              },
+              {
+                "at": 1800712673392,
+                "label": "Отправлен в регион",
+                "city": "Пенза"
+              },
+              {
+                "at": 1800851936978,
+                "label": "Прибыл на склад выдачи",
+                "city": "Саратов"
+              },
+              {
+                "at": 1800959549748,
+                "label": "Передан на доставку",
+                "city": "Отделение получателя"
+              },
+              {
+                "at": 1801029181541,
+                "label": "Доставлен",
+                "city": "Адрес получателя"
+              }
+            ]
+          },
+          "base": "assault"
+        }
+      }
+    ],
+    "active": "mwz7kl1x-vyi5os4",
+    "events": [
+      {
+        "id": "mwz7kl1x-vyi5os4-v2-story-7",
+        "fighter": "mwz7kl1x-vyi5os4",
+        "at": 1800107949191,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · В госпитале",
+        "kind": "red",
+        "read": false
+      },
+      {
+        "id": "mwz7kl1x-vyi5os4-v2-story-6",
+        "fighter": "mwz7kl1x-vyi5os4",
+        "at": 1800083039753,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Ранен",
+        "kind": "red",
+        "read": false
+      },
+      {
+        "id": "mwz7kl1x-vyi5os4-v2-story-5",
+        "fighter": "mwz7kl1x-vyi5os4",
+        "at": 1800065184830,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Петушнули",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl1x-vyi5os4-v2-story-4",
+        "fighter": "mwz7kl1x-vyi5os4",
+        "at": 1800043276018,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Отправлен в штурма",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl1x-vyi5os4-v2-story-3",
+        "fighter": "mwz7kl1x-vyi5os4",
+        "at": 1800014808548,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Служба продолжается",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl1x-vyi5os4-v2-story-2",
+        "fighter": "mwz7kl1x-vyi5os4",
+        "at": 1800000240000,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Служба продолжается",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl1x-vyi5os4-v2-story-1",
+        "fighter": "mwz7kl1x-vyi5os4",
+        "at": 1800000120000,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · На позиции",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl1x-vyi5os4-v2-story-0",
+        "fighter": "mwz7kl1x-vyi5os4",
+        "at": 1800000000000,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Прибыл на ноль",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl1x-crjduy0",
+        "at": 1795797678741,
+        "title": "Досье оформлено",
+        "body": "Архив 1.11: принят в программу заботы.",
+        "kind": "info",
+        "read": false,
+        "fighter": "mwz7kl1x-vyi5os4"
+      }
+    ],
+    "tickets": [],
+    "payments": [],
+    "settings": {
+      "notifications": false,
+      "autoRefresh": true,
+      "reduced": false
+    },
+    "data": null
+  },
+  {
+    "version": 1,
+    "onboarded": false,
+    "fighters": [
+      {
+        "id": "mwz7kl29-fqp5nlc",
+        "name": "Архив 1.11",
+        "type": "contract",
+        "personalNumber": "",
+        "contractRegion": "",
+        "photo": "",
+        "role": "infantry",
+        "status": 600,
+        "severe": false,
+        "created": 1800000000000,
+        "deadline": 1800081159328,
+        "history": [
+          {
+            "status": 100,
+            "at": 1800000000000,
+            "text": "Досье оформлено",
+            "kind": "dossier"
+          },
+          {
+            "id": "mwz7kl29-fqp5nlc-v2-story-0",
+            "status": 100,
+            "text": "Прибыл на ноль",
+            "at": 1800000000000,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl29-fqp5nlc-v2-story-1",
+            "status": 100,
+            "text": "На позиции",
+            "at": 1800000120000,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl29-fqp5nlc-v2-story-2",
+            "status": 100,
+            "text": "Служба продолжается",
+            "at": 1800000240000,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl29-fqp5nlc-v2-story-3",
+            "status": 100,
+            "text": "Петушнули",
+            "at": 1800016310431,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl29-fqp5nlc-v2-story-4",
+            "status": 300,
+            "text": "Ранен",
+            "at": 1800036819133,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl29-fqp5nlc-v2-story-5",
+            "status": 300,
+            "text": "В госпитале",
+            "at": 1800053464131,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl29-fqp5nlc-v2-story-6",
+            "status": 600,
+            "text": "Списан по ранению",
+            "at": 1800081159328,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl29-fqp5nlc-document-1800081159328-8",
+            "status": 600,
+            "text": "Получение документа подтверждено. Доступны оформление выплаты и билет ВетерRUN.",
+            "at": 1800081159328,
+            "kind": "document"
+          },
+          {
+            "id": "mwz7kl29-fqp5nlc-payment-1800081159328-9",
+            "status": 600,
+            "text": "Заявка на выплату сформирована.",
+            "at": 1800081159328,
+            "kind": "payment"
+          }
+        ],
+        "outside": false,
+        "eligible": true,
+        "zpg": {
+          "version": 2,
+          "seed": 385,
+          "startedAt": 1800000000000,
+          "lastAt": 1800081159328,
+          "speed": 30,
+          "cursor": 7,
+          "plan": [
+            {
+              "id": "story-0",
+              "node": "arrival",
+              "base": "position",
+              "at": 1800000000000,
+              "text": "Прибыл на ноль",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-1",
+              "node": "positionIntro",
+              "base": "position",
+              "at": 1800000120000,
+              "text": "На позиции",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-2",
+              "node": "continue",
+              "base": "position",
+              "at": 1800000240000,
+              "text": "Служба продолжается",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-3",
+              "node": "hit",
+              "base": "position",
+              "at": 1800016310431,
+              "text": "Петушнули",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-4",
+              "node": "wounded",
+              "base": "position",
+              "at": 1800036819133,
+              "text": "Ранен",
+              "status": 300,
+              "terminal": null,
+              "special": false,
+              "sector": "Медпункт"
+            },
+            {
+              "id": "story-5",
+              "node": "hospital",
+              "base": "position",
+              "at": 1800053464131,
+              "text": "В госпитале",
+              "status": 300,
+              "terminal": null,
+              "special": false,
+              "sector": "Медпункт"
+            },
+            {
+              "id": "story-6",
+              "node": "discharged",
+              "base": "position",
+              "at": 1800081159328,
+              "text": "Списан по ранению",
+              "status": 600,
+              "terminal": "discharge",
+              "special": false,
+              "sector": "Служба завершена"
+            }
+          ],
+          "current": "discharged",
+          "pending": null,
+          "endedAt": 1800081159328,
+          "outcome": "discharge",
+          "deathPresented": false,
+          "specialPresented": [],
+          "sector": "Служба завершена",
+          "legacy": false,
+          "deathAt": 1800081159328,
+          "plannedOutcome": "discharge",
+          "paper": {
+            "kind": "paper",
+            "number": "PH-MWZ7KL29-FQP5NLC",
+            "at": 1800081159328,
+            "eta": 1800696144597,
+            "stage": 0,
+            "steps": [
+              {
+                "at": 1800081159328,
+                "label": "Принята почтой",
+                "city": "Пункт отправления"
+              },
+              {
+                "at": 1800154957560,
+                "label": "Покинула сортировочный центр",
+                "city": "Тверь"
+              },
+              {
+                "at": 1800271804761,
+                "label": "Прибыла на сортировку",
+                "city": "Казань"
+              },
+              {
+                "at": 1800388651963,
+                "label": "Передана в следующий узел",
+                "city": "Самара"
+              },
+              {
+                "at": 1800523948722,
+                "label": "Прибыла в отделение",
+                "city": "Саратов"
+              },
+              {
+                "at": 1800628496217,
+                "label": "Передана почтальону",
+                "city": "Отделение получателя"
+              },
+              {
+                "at": 1800696144597,
+                "label": "Получена",
+                "city": "Адрес получателя"
+              }
+            ]
+          },
+          "cargo": {
+            "kind": "cargo",
+            "number": "SAM-MWZ7KL29-FQP5NLC",
+            "at": 1800081159328,
+            "eta": 1800689513029,
+            "stage": 0,
+            "steps": [
+              {
+                "at": 1800081159328,
+                "label": "Принят к перевозке",
+                "city": "Пункт отправления"
+              },
+              {
+                "at": 1800154161772,
+                "label": "Передан в транспортный узел",
+                "city": "Тверь"
+              },
+              {
+                "at": 1800269748975,
+                "label": "Прибыл на перевалочный пункт",
+                "city": "Тамбов"
+              },
+              {
+                "at": 1800385336178,
+                "label": "Отправлен в регион",
+                "city": "Саратов"
+              },
+              {
+                "at": 1800519173993,
+                "label": "Прибыл на склад выдачи",
+                "city": "Самара"
+              },
+              {
+                "at": 1800622594122,
+                "label": "Передан на доставку",
+                "city": "Отделение получателя"
+              },
+              {
+                "at": 1800689513029,
+                "label": "Доставлен",
+                "city": "Адрес получателя"
+              }
+            ]
+          },
+          "base": "position",
+          "notice": {
+            "number": "SP-MWZ7KL29-FQP5NLC",
+            "title": "Свидетельство о списании",
+            "at": 1800081159328,
+            "name": "Архив 1.11",
+            "personalNumber": "",
+            "contractRegion": "",
+            "role": "infantry",
+            "type": "contract",
+            "openedAt": 1800081159328,
+            "acknowledgedAt": 1800081159328
+          }
+        }
+      }
+    ],
+    "active": "mwz7kl29-fqp5nlc",
+    "events": [
+      {
+        "id": "mwz7kl29-fqp5nlc-payment-1800081159328-9",
+        "fighter": "mwz7kl29-fqp5nlc",
+        "at": 1800081159328,
+        "title": "История конверсии",
+        "body": "Архив 1.11 · Заявка на выплату сформирована.",
+        "kind": "amber",
+        "read": false
+      },
+      {
+        "id": "mwz7kl29-fqp5nlc-document-1800081159328-8",
+        "fighter": "mwz7kl29-fqp5nlc",
+        "at": 1800081159328,
+        "title": "История конверсии",
+        "body": "Архив 1.11 · Получение документа подтверждено. Доступны оформление выплаты и билет ВетерRUN.",
+        "kind": "amber",
+        "read": false
+      },
+      {
+        "id": "mwz7kl29-fqp5nlc-v2-story-6",
+        "fighter": "mwz7kl29-fqp5nlc",
+        "at": 1800081159328,
+        "title": "Поздравляем! Ваш боец списан! Ожидайте своего самовара",
+        "body": "Архив 1.11 · Списан по ранению",
+        "kind": "amber",
+        "read": false
+      },
+      {
+        "id": "mwz7kl29-fqp5nlc-v2-story-5",
+        "fighter": "mwz7kl29-fqp5nlc",
+        "at": 1800053464131,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · В госпитале",
+        "kind": "red",
+        "read": false
+      },
+      {
+        "id": "mwz7kl29-fqp5nlc-v2-story-4",
+        "fighter": "mwz7kl29-fqp5nlc",
+        "at": 1800036819133,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Ранен",
+        "kind": "red",
+        "read": false
+      },
+      {
+        "id": "mwz7kl29-fqp5nlc-v2-story-3",
+        "fighter": "mwz7kl29-fqp5nlc",
+        "at": 1800016310431,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Петушнули",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl29-fqp5nlc-v2-story-2",
+        "fighter": "mwz7kl29-fqp5nlc",
+        "at": 1800000240000,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Служба продолжается",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl29-fqp5nlc-v2-story-1",
+        "fighter": "mwz7kl29-fqp5nlc",
+        "at": 1800000120000,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · На позиции",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl29-fqp5nlc-v2-story-0",
+        "fighter": "mwz7kl29-fqp5nlc",
+        "at": 1800000000000,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Прибыл на ноль",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl29-0ok1ck4",
+        "at": 1795797678753,
+        "title": "Досье оформлено",
+        "body": "Архив 1.11: принят в программу заботы.",
+        "kind": "info",
+        "read": false,
+        "fighter": "mwz7kl29-fqp5nlc"
+      }
+    ],
+    "tickets": [],
+    "payments": [
+      {
+        "id": "pay-mwz7kl29-fqp5nlc",
+        "fighter": "mwz7kl29-fqp5nlc",
+        "amount": 5000000,
+        "stage": 0,
+        "at": 1800081159328,
+        "reason": "Свидетельство о списании — получение подтверждено"
+      }
+    ],
+    "settings": {
+      "notifications": false,
+      "autoRefresh": true,
+      "reduced": false
+    },
+    "data": null
+  },
+  {
+    "version": 1,
+    "onboarded": false,
+    "fighters": [
+      {
+        "id": "mwz7kl2k-lxvvt0r",
+        "name": "Архив 1.11",
+        "type": "contract",
+        "personalNumber": "",
+        "contractRegion": "",
+        "photo": "",
+        "role": "infantry",
+        "status": 700,
+        "severe": false,
+        "created": 1800000000000,
+        "deadline": 1800183943923,
+        "history": [
+          {
+            "status": 100,
+            "at": 1800000000000,
+            "text": "Досье оформлено",
+            "kind": "dossier"
+          },
+          {
+            "id": "mwz7kl2k-lxvvt0r-v2-story-0",
+            "status": 100,
+            "text": "Прибыл на ноль",
+            "at": 1800000000000,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl2k-lxvvt0r-v2-story-1",
+            "status": 100,
+            "text": "На позиции",
+            "at": 1800000120000,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl2k-lxvvt0r-v2-story-2",
+            "status": 100,
+            "text": "Служба продолжается",
+            "at": 1800000240000,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl2k-lxvvt0r-v2-story-3",
+            "status": 100,
+            "text": "Отправлен в штурма",
+            "at": 1800021898275,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl2k-lxvvt0r-v2-story-4",
+            "status": 100,
+            "text": "Вашего бойца изнасиловал сослуживец",
+            "at": 1800038921451,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl2k-lxvvt0r-v2-story-5",
+            "status": 100,
+            "text": "Взят в плен",
+            "at": 1800056253884,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl2k-lxvvt0r-v2-story-6",
+            "status": 100,
+            "text": "В плену. Ждет обмена",
+            "at": 1800083054174,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl2k-lxvvt0r-v2-story-7",
+            "status": 100,
+            "text": "Обменян. Арестован за госизмену",
+            "at": 1800169454174,
+            "kind": "service"
+          },
+          {
+            "id": "mwz7kl2k-lxvvt0r-v2-story-8",
+            "status": 700,
+            "text": "Ваш боец госизменник. Вы семья предателей",
+            "at": 1800183943923,
+            "kind": "service"
+          }
+        ],
+        "outside": false,
+        "eligible": false,
+        "zpg": {
+          "version": 2,
+          "seed": 522,
+          "startedAt": 1800000000000,
+          "lastAt": 1800183943923,
+          "speed": 30,
+          "cursor": 9,
+          "plan": [
+            {
+              "id": "story-0",
+              "node": "arrival",
+              "base": "position",
+              "at": 1800000000000,
+              "text": "Прибыл на ноль",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-1",
+              "node": "positionIntro",
+              "base": "position",
+              "at": 1800000120000,
+              "text": "На позиции",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-2",
+              "node": "continue",
+              "base": "position",
+              "at": 1800000240000,
+              "text": "Служба продолжается",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Сектор А-1"
+            },
+            {
+              "id": "story-3",
+              "node": "assault",
+              "base": "assault",
+              "at": 1800021898275,
+              "text": "Отправлен в штурма",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Штурмы"
+            },
+            {
+              "id": "story-4",
+              "node": "abusedBy",
+              "base": "assault",
+              "at": 1800038921451,
+              "text": "Вашего бойца изнасиловал сослуживец",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Штурмы"
+            },
+            {
+              "id": "story-5",
+              "node": "captive",
+              "base": "assault",
+              "at": 1800056253884,
+              "text": "Взят в плен",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "В плену"
+            },
+            {
+              "id": "story-6",
+              "node": "waiting",
+              "base": "assault",
+              "at": 1800083054174,
+              "text": "В плену. Ждет обмена",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "В плену"
+            },
+            {
+              "id": "story-7",
+              "node": "treasonArrest",
+              "base": "assault",
+              "at": 1800169454174,
+              "text": "Обменян. Арестован за госизмену",
+              "status": 100,
+              "terminal": null,
+              "special": false,
+              "sector": "Штурмы"
+            },
+            {
+              "id": "story-8",
+              "node": "traitor",
+              "base": "assault",
+              "at": 1800183943923,
+              "text": "Ваш боец госизменник. Вы семья предателей",
+              "status": 700,
+              "terminal": "traitor",
+              "special": false,
+              "sector": "Служба завершена"
+            }
+          ],
+          "current": "traitor",
+          "pending": null,
+          "endedAt": 1800183943923,
+          "outcome": "traitor",
+          "deathPresented": false,
+          "specialPresented": [],
+          "sector": "Служба завершена",
+          "legacy": false,
+          "deathAt": 1800183943923,
+          "plannedOutcome": "traitor",
+          "base": "assault"
+        }
+      }
+    ],
+    "active": "mwz7kl2k-lxvvt0r",
+    "events": [
+      {
+        "id": "mwz7kl2k-lxvvt0r-v2-story-8",
+        "fighter": "mwz7kl2k-lxvvt0r",
+        "at": 1800183943923,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Ваш боец госизменник. Вы семья предателей",
+        "kind": "gray",
+        "read": false
+      },
+      {
+        "id": "mwz7kl2k-lxvvt0r-v2-story-7",
+        "fighter": "mwz7kl2k-lxvvt0r",
+        "at": 1800169454174,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Обменян. Арестован за госизмену",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl2k-lxvvt0r-v2-story-6",
+        "fighter": "mwz7kl2k-lxvvt0r",
+        "at": 1800083054174,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · В плену. Ждет обмена",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl2k-lxvvt0r-v2-story-5",
+        "fighter": "mwz7kl2k-lxvvt0r",
+        "at": 1800056253884,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Взят в плен",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl2k-lxvvt0r-v2-story-4",
+        "fighter": "mwz7kl2k-lxvvt0r",
+        "at": 1800038921451,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Вашего бойца изнасиловал сослуживец",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl2k-lxvvt0r-v2-story-3",
+        "fighter": "mwz7kl2k-lxvvt0r",
+        "at": 1800021898275,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Отправлен в штурма",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl2k-lxvvt0r-v2-story-2",
+        "fighter": "mwz7kl2k-lxvvt0r",
+        "at": 1800000240000,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Служба продолжается",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl2k-lxvvt0r-v2-story-1",
+        "fighter": "mwz7kl2k-lxvvt0r",
+        "at": 1800000120000,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · На позиции",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl2k-lxvvt0r-v2-story-0",
+        "fighter": "mwz7kl2k-lxvvt0r",
+        "at": 1800000000000,
+        "title": "ZVOдка службы",
+        "body": "Архив 1.11 · Прибыл на ноль",
+        "kind": "green",
+        "read": false
+      },
+      {
+        "id": "mwz7kl2k-ghkd7m8",
+        "at": 1795797678764,
+        "title": "Досье оформлено",
+        "body": "Архив 1.11: принят в программу заботы.",
+        "kind": "info",
+        "read": false,
+        "fighter": "mwz7kl2k-lxvvt0r"
+      }
+    ],
+    "tickets": [],
+    "payments": [],
+    "settings": {
+      "notifications": false,
+      "autoRefresh": true,
+      "reduced": false
+    },
+    "data": null
+  }
+]

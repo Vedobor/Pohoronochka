@@ -1,0 +1,138 @@
+{
+  "checkedAt": 1795205929129,
+  "errors": {},
+  "rates": {
+    "date": "2026-09-30",
+    "period": "Сентябрь 2026",
+    "url": "https://datawrapper.dwcdn.net/FwqLw/1/dataset.csv",
+    "source": "https://re-russia.net/analytics/0463/",
+    "rows": [
+      {
+        "name": "Магаданская обл.",
+        "amount": 3600000
+      },
+      {
+        "name": "Чукотский АО",
+        "amount": 3600000
+      },
+      {
+        "name": "Ямало-Ненецкий АО",
+        "amount": 3600000
+      },
+      {
+        "name": "Ханты-Мансийский АО",
+        "amount": 3550000
+      },
+      {
+        "name": "Санкт-Петербург",
+        "amount": 3500000
+      },
+      {
+        "name": "Ленинградская обл.",
+        "amount": 3500000
+      },
+      {
+        "name": "Карачаево-Черкесия",
+        "amount": 3100000
+      },
+      {
+        "name": "Чувашия",
+        "amount": 3100000
+      },
+      {
+        "name": "Волгоградская обл.",
+        "amount": 3000000
+      },
+      {
+        "name": "Камчатский край",
+        "amount": 3000000
+      },
+      {
+        "name": "Приморский край",
+        "amount": 3000000
+      },
+      {
+        "name": "Ростовская обл.",
+        "amount": 3000000
+      },
+      {
+        "name": "Саха",
+        "amount": 3000000
+      },
+      {
+        "name": "Тюменская обл.",
+        "amount": 3000000
+      },
+      {
+        "name": "Кабардино-Балкария",
+        "amount": 2800000
+      },
+      {
+        "name": "Вологодская обл.",
+        "amount": 2700000
+      },
+      {
+        "name": "Дагестан",
+        "amount": 2700000
+      },
+      {
+        "name": "Ставропольский край",
+        "amount": 2700000
+      },
+      {
+        "name": "Астраханская обл.",
+        "amount": 2600000
+      },
+      {
+        "name": "Владимирская обл.",
+        "amount": 2600000
+      },
+      {
+        "name": "Курганская обл.",
+        "amount": 2600000
+      },
+      {
+        "name": "Московская обл.",
+        "amount": 2600000
+      },
+      {
+        "name": "Алтайский край",
+        "amount": 2500000
+      },
+      {
+        "name": "Калининградская обл.",
+        "amount": 2500000
+      }
+    ],
+    "fetchedAt": 1795205929481
+  },
+  "csis": {
+    "url": "https://www.csis.org/analysis/russian-blood-and-treasure-ballooning-costs-putins-war",
+    "label": "CSIS",
+    "kind": "Оценка убитых, раненых и пропавших",
+    "value": 1400000,
+    "date": "2026-06-30",
+    "deaths": 450000,
+    "territoryKm2": 75000,
+    "territoryPercent": 12,
+    "fetchedAt": 1795205929609,
+    "published": "2026-07-01"
+  },
+  "minfin": {
+    "url": "https://index.minfin.com.ua/russian-invading/casualties/",
+    "label": "Генштаб ВСУ / Минфин",
+    "kind": "Заявленные потери личного состава",
+    "value": 1633130,
+    "date": "2026-11-20",
+    "delta": 2150,
+    "fetchedAt": 1795205929874
+  },
+  "zona": {
+    "url": "https://zona.media/casualties",
+    "label": "Медиазона · BBC",
+    "kind": "Поимённо подтверждённые погибшие",
+    "value": 285881,
+    "date": "2026-11-06",
+    "fetchedAt": 1795205930036
+  }
+}

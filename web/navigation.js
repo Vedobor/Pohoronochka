@@ -1,0 +1,18 @@
+'use strict';
+function sectionHome(id){
+ const cabinet=id==='cabinet',f=active();
+ const items=cabinet?[
+  ['fighter','Мой боец','user',f?`${f.name} · ${ZPG.statusLabel(f)}`:'Досье, статусы и отслеживание маршрута'],
+  ['payments','Выплаты','wallet','Начисления, документы и доставка'],
+  ['account','Аккаунт','user','Личные данные для доставки'],
+  ['leaders','Победительницы','award','Рейтинг, выплаты и истории победительниц'],
+  ['archive','Архив','database','Ещё одна строка в общем списке']
+ ]:[['market','Биржа','tag','Регионы, предложения и ваши лоты'],['jobs','Хедхантинг','file','Каталог вакансий и направления']];
+ return heading(cabinet?'Личный кабинет':'МаркетплейZ',cabinet?'Ваши досье, начисления и победительницы — в одном месте.':'Предложения и направления. Отправьте своих мужчин конвертироваться на ZVO.')+
+ `<section class="hub-grid" aria-label="${cabinet?'Разделы личного кабинета':'Разделы маркетплейса'}">${items.map(([to,title,ic,desc])=>`<button class="card hub-card" data-nav="${to}"><span class="hub-icon">${icon(ic)}</span><h2>${title}</h2><p>${E(desc)}</p><span class="hub-open">Открыть ${icon('arrow')}</span></button>`).join('')}</section>`;
+}
+function sectionNavigation(){const parent=parents[tab];if(!parent)return '';const title=sections.find(t=>t[0]===parent)[1];return `<div class="section-navigation"><button class="btn text section-back" data-nav="${parent}"><span aria-hidden="true">←</span> ${title}</button><nav aria-label="${title}">${sections.filter(t=>parents[t[0]]===parent).sort((a,b)=>parent==='cabinet'?cabinetOrder.indexOf(a[0])-cabinetOrder.indexOf(b[0]):0).map(([id,label])=>`<button class="chip ${tab===id?'selected':''}" data-nav="${id}" ${tab===id?'aria-current="page"':''}>${label}</button>`).join('')}</nav></div>`}
+function rosstatSource(){const v=data().rosstat;if(!v)return '';return `<section class="card source-card"><div class="card-title"><h2>Медуза × Медиазона · исследование Росстата</h2>${badge('НОВАЯ МЕТОДИКА')}</div><div class="source-value">≈ ${fmt(v.value)}</div><h3>Оценка погибших с учётом незарегистрированных смертей</h3><p>В модель входят пропавшие без вести. Это оценка, а не число установленных поимённо погибших.</p><p><strong>${fmt(v.registeredDeaths)}</strong> — зарегистрированные смерти, отнесённые исследователями к военным потерям. Эта величина и модельная оценка не складываются.</p><p>Данные: к концу сентября 2026 · публикация ${date(v.published)}. Методика учитывает задержки регистрации; особенно неопределённы последние 12 месяцев.</p><p class="small muted">Обновление проверяет эту публикацию и её числовые исправления. Новое исследование с иной методикой требует отдельного подключения. Используются только опубликованные агрегаты.</p><p>Последний успешный запрос: ${v.fetchedAt?date(v.fetchedAt)+' · '+time(v.fetchedAt):'встроенная сводка'}.${data().errors?.rosstat?' <span class="error-note">'+E(data().errors.rosstat)+'. Сохранены предыдущие данные.</span>':''}</p>${sourceButton(v.url,'Исследование и методика')}</section>`}
+
+
+function sourceReview(){return `<section class="card source-card"><h2>Проверка источников · 30.11.2026</h2><p>Повторно проверены шесть наборов данных: Медиазона/BBC, ВСУ/Минфин, CSIS, Медуза/Медиазона, региональные ставки Re:Russia и месячная территория DeepState/Visua.no. У каждой величины сохранена дата самого источника.</p><p>Проверены также 20 адресов публикаций, справочников и наборов данных. CSIS и ISW ограничивают часть запросов; у CSIS проверка новых докладов неполная. Старые значения при ошибке сохраняются.</p><p>Региональные ставки и калькулятор остаются архивом опубликованных условий. Доступность страницы не подтверждает действие тарифа или редакции нормативного акта на сегодня.</p></section>`}

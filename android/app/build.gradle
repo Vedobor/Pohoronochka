@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'art.pohoronochka.app'
+ compileSdk 35
+ defaultConfig { applicationId 'art.pohoronochka.app'; minSdk 26; targetSdk 35; versionCode 17; versionName '1.0 alpha' }
+ sourceSets { main { assets.srcDirs = ['../../build/assets'] } }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+ buildTypes { release { minifyEnabled false } }
+}
+dependencies { implementation 'org.brotli:dec:0.1.2' }

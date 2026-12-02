@@ -1,0 +1,2 @@
+Synthetic structural fixture, not executable publisher code.
+[{"w":"last_total","real":282993},{"w":"current_date","rnd":"31.12.2025","real":"6.11.2026"},{"w":"current_total","rnd":351816,"real":285881}]
